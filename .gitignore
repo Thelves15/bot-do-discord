@@ -1,0 +1,5 @@
+# Node.js dependencies
+node_modules/
+
+# Discord bot secret token
+.env

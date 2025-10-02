@@ -1,18 +1,18 @@
 {
   "name": "bot-de-cagadas",
   "version": "1.0.0",
-  "description": "",
+  "description": "Bot do Discord para registrar cagadas da semana",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "discord.js": "^14.22.1",
     "dotenv": "^17.2.3",
-    "node-cron": "^4.2.1",
+    "node-cron": "^3.0.3",
     "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
